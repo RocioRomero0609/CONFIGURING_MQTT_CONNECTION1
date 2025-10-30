@@ -1,0 +1,7 @@
+Name: Publicador1
+Id: g=78d71dcf3a8924fa8c7bb3e751965a51
+Type: FolderType
+Children:
+- Name: Nivel_Tanque1
+  Type: BaseDataVariableType
+  DataType: Int32

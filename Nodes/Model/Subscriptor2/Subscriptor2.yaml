@@ -1,0 +1,7 @@
+Name: Subscriptor2
+Id: g=729dacf4f9da0261583a5702cdd32f4d
+Type: FolderType
+Children:
+- Name: Nivel_Tanque2
+  Type: BaseDataVariableType
+  DataType: Int32

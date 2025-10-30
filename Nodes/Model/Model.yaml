@@ -1,0 +1,7 @@
+Name: Model
+Type: ModelCategoryFolder
+Children:
+- File: Publicador1/Publicador1.yaml
+- File: Subscriptor1/Subscriptor1.yaml
+- File: Publicador2/Publicador2.yaml
+- File: Subscriptor2/Subscriptor2.yaml

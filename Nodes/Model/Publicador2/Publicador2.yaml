@@ -1,0 +1,8 @@
+Name: Publicador2
+Id: g=3f701058ffbfe16861c50ec7790e4168
+Type: FolderType
+Children:
+- Name: Nivel_Tanque2
+  Id: g=7a4f25e79c12c769ab7152fdda18b8c7
+  Type: BaseDataVariableType
+  DataType: Int32
